@@ -1,4 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <style name="Theme.NetGuard" parent="android:Theme.Material.Light.NoActionBar"/>
+    <style name="Base.Theme.NetGuard" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/purple_40</item>
+        <item name="colorOnPrimary">@color/md_theme_light_on_primary</item>
+        <item name="colorSecondary">@color/purple_grey_40</item>
+        <item name="colorTertiary">@color/pink_40</item>
+        <item name="android:colorBackground">@color/md_theme_light_background</item>
+        <item name="colorSurface">@color/md_theme_light_surface</item>
+        <item name="colorOnSurface">@color/md_theme_light_on_surface</item>
+    </style>
+
+    <style name="Theme.NetGuard" parent="Base.Theme.NetGuard" />
 </resources>
